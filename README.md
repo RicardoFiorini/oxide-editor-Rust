@@ -11,7 +11,7 @@
 -   **Arquitetura Modular**: O código é organizado em módulos com responsabilidades claras (`editor`, `document`, `terminal`), seguindo o padrão MVC.
 -   **Saída Segura**: Garante que o estado do terminal seja sempre restaurado ao sair, mesmo em caso de pânico.
 
-## Arquitetura Sênior e Decisões de Design
+## Arquitetura e Decisões de Design
 
 O Oxide foi projetado para ser mais do que um simples script. As seguintes decisões arquitetônicas o qualificam como um projeto de nível sênior:
 
@@ -61,4 +61,5 @@ Este projeto é uma base sólida. As próximas funcionalidades para consolidá-l
 Este projeto foi desenvolvido por **Ricardo Fiorini Cuato**.
 
 -   **GitHub**: [github.com/RicardoFiorini](https://github.com/RicardoFiorini)
+
 -   **LinkedIn**: [linkedin.com/in/ricardofiorini](https://www.linkedin.com/in/ricardofiorini/)
