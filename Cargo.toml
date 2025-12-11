@@ -1,0 +1,12 @@
+[package]
+name = "oxide_editor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# A crate principal para manipulação de terminal (raw mode, cores, cursor)
+crossterm = "0.27.0"
+# Para obter o tamanho do terminal de forma simples
+term_size = "0.3.2"
+# Para tratamento de erros mais ergonômico
+anyhow = "1.0.86"
